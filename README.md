@@ -11,7 +11,7 @@ Pytorch, python, bash, linux, containers, pandas, scikit-learn, numpy, tensorflo
 ### My favorite projects
 * GenAI for drug discovery: Coming soon
 * SARS-CoV-2 prediction:. [Code](https://github.com/bsaldivaremc2/sarscov2_rm_prediction), [Paper](https://www.mdpi.com/1422-0067/23/23/14683)
-* Face recognition implementation: [Backend Code (Off)](https://github.com/bsaldivaremc2/face_recognition), [Frontend code](https://github.com/bsaldivaremc2/facenet), [Web](https://bsaldivaremc2.github.io/facenet/)
+* Face recognition implementation: [Backend Code)](https://github.com/bsaldivaremc2/face_recognition), [Frontend code](https://github.com/bsaldivaremc2/facenet), [Web (Off)](https://bsaldivaremc2.github.io/facenet/)
 
 ### My favorite packages  
 * Chemimg: Make 2D Image representations of molecules (SMILES) but easily done. [Code](https://github.com/bsaldivaremc2/chemimg), [Pypi](https://pypi.org/project/chemimg/)
